@@ -7,7 +7,7 @@ markets and staying connected with the makers you love. This repository hosts
 the project's case-study website: the story of how the app was researched,
 designed, tested, and revised.
 
-**Live site:** <https://cse-440-guilded4b-1n8c.vercel.app/>
+**Live site:** <https://guilded-marketgoers.vercel.app/>
 
 The site walks through the problem (markets are full of makers, but finding them
 again is hard), the proposed solution (discover, verify, follow, and navigate to
